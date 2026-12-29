@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Year Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .love-message{margin:-14px 0 28px;color:#ffb5dc;font-family:"Playfair Display",serif;font-size:clamp(1.35rem,4vw,2rem);font-style:italic;text-shadow:0 0 12px rgba(255,120,200,.8);animation:love-glow 2s ease-in-out infinite alternate}.love-message span{display:inline-block;color:#ff78c8;font-family:serif;font-size:1.2em;font-style:normal;animation:heart-beat 1.15s ease-in-out infinite}.love-message span:last-child{animation-delay:.2s}@keyframes love-glow{to{text-shadow:0 0 24px rgba(255,120,200,1),0 0 40px rgba(255,217,120,.35)}}@keyframes heart-beat{50%{transform:scale(1.25)}}
+    .first-wish{margin:-16px 0 20px;color:#ffe9a6;font-size:.88rem;letter-spacing:.04em}.first-wish strong{color:#ff9dcd}.love-card{width:min(440px,100%);margin:0 0 22px;padding:19px 22px;border:1px solid rgba(255,183,220,.27);border-radius:18px;background:linear-gradient(135deg,rgba(255,120,200,.12),rgba(255,217,120,.08));box-shadow:0 14px 45px rgba(0,0,0,.16);backdrop-filter:blur(12px)}.card-kicker{margin:0 0 5px;color:#ffb5dc;font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.love-card h2{margin:0;color:var(--cream);font-family:"Playfair Display",serif;font-size:1.55rem}.card-preview{margin:8px 0 14px;color:var(--muted);font-size:.82rem}.letter-button{border:1px solid rgba(255,217,120,.5);border-radius:99px;padding:9px 16px;color:#ffe9a6;background:rgba(255,217,120,.09);cursor:pointer;font:inherit;font-size:.78rem;transition:all .2s}.letter-button:hover{background:rgba(255,217,120,.2);transform:translateY(-2px)}.hidden-letter{display:none;margin:16px 0 2px;color:#f8dfed;font-size:.84rem;line-height:1.65}.love-card.open .hidden-letter{display:block;animation:letter-reveal .6s ease both}.love-card.open .card-preview{display:none}@keyframes letter-reveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <div class="light-rail light-rail-left" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="light-rail light-rail-right" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="sky-glow"></div><canvas id="fireworks" aria-hidden="true"></canvas><div id="confetti" aria-hidden="true"></div>
+  <main class="hero">
+    <p class="eyebrow">✦ A fresh chapter begins ✦</p><h1>Happy New Year</h1><p class="year" id="year"></p>
+    <p class="message">May your year sparkle with joy, courage, and beautiful surprises.</p>
+    <p class="love-message"><span>♥</span> I love you, Aparajita <span>♥</span></p>
+    <p class="first-wish">My first wish of the year is <strong>you</strong>.</p>
+    <section class="love-card" aria-label="A special New Year message">
+      <p class="card-kicker">A little letter for you</p>
+      <h2>To my favorite person</h2>
+      <p class="card-preview">There is something I want you to carry into this new year...</p>
+      <button class="letter-button" id="letterButton">Open my heart ♥</button>
+      <p class="hidden-letter" id="hiddenLetter">Thank you for making ordinary days feel magical. I hope this year brings us closer, gives us countless reasons to smile, and fills our story with memories we will always treasure. Whatever comes next, I want to experience it with you.</p>
+    </section>
+    <section class="countdown-card" aria-label="Countdown to the New Year"><p class="countdown-label">COUNTING DOWN TO MIDNIGHT</p>
+      <div class="countdown"><div><strong id="days">00</strong><span>Days</span></div><i>:</i><div><strong id="hours">00</strong><span>Hours</span></div><i>:</i><div><strong id="minutes">00</strong><span>Minutes</span></div><i>:</i><div><strong id="seconds">00</strong><span>Seconds</span></div></div>
+    </section>
+    <button class="celebrate-button" id="celebrateButton">Celebrate <span>✦</span></button><p class="hint">Turn up the joy and make a wish</p>
+  </main><footer>Made with <span>♥</span> for a bright new beginning</footer><script src="script.js"></script>
+</body></html>
